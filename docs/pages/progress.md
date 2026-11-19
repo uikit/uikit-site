@@ -15,21 +15,17 @@ To apply this component, add the `.uk-progress` class to a `<progress>` element.
 
 <script>
 
-    UIkit.util.ready(function () {
+    var bar = document.getElementById('js-progressbar');
 
-        var bar = document.getElementById('js-progressbar');
+    var animate = setInterval(function () {
 
-        var animate = setInterval(function () {
+        bar.value += 10;
 
-            bar.value += 10;
+        if (bar.value >= bar.max) {
+            clearInterval(animate);
+        }
 
-            if (bar.value >= bar.max) {
-                clearInterval(animate);
-            }
-
-        }, 1000);
-
-    });
+    }, 1000);
 
 </script>
 
