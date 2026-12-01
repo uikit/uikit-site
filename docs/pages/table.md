@@ -288,7 +288,7 @@ To vertically center table content, just add the `.uk-table-middle` class. You c
 
 ## Responsive table
 
-If your table happens to be wider than its container element or would eventually get too big on a specific viewport width, just  wrap it inside a `<div>` element and add the `.uk-overflow-auto` class from the [Utility component](utility.md#overflow). This creates a container that provides a horizontal scrollbar whenever the elements inside it are wider than the container itself.
+If your table happens to be wider than its container element or would eventually get too big on a specific viewport width, just  wrap it inside a `<div>` element and add the `.uk-overflow-auto` class from the [Overflow component](overflow.md). This creates a container that provides a horizontal scrollbar whenever the elements inside it are wider than the container itself.
 
 ```html
 <div class="uk-overflow-auto">

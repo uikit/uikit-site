@@ -64,6 +64,7 @@
         "Navbar": "navbar",
         "Notification": "notification",
         "Off-canvas": "offcanvas",
+        "Overflow": "overflow",
         "Overlay": "overlay",
         "Padding": "padding",
         "Pagination": "pagination",
