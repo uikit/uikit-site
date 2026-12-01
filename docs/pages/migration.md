@@ -6,13 +6,21 @@
 
 ## Migration from UIkit 3.25 to 3.26
 
-UIkit 3.26 renames Floating Shadow from `.uk-box-shadow-bottom` to `.uk-floating-shadow`. Just find and replace the old class in your markup and custom CSS. Logo, Dropcap and Floating Shadow are now documented as standalone components instead of being grouped under the Utility component.
+UIkit 3.26 renames Floating Shadow from `.uk-box-shadow-bottom` to `.uk-floating-shadow`. Just find and replace the old class in your markup and custom CSS. Logo, Dropcap, Floating Shadow and Overflow are now documented as standalone components instead of being grouped under the Utility component.
 
 Stacked grid columns now use `row-gap` without relying on the `uk-grid` attribute. If you added `uk-grid` only to create vertical spacing in a stacked layout, you can remove it. Keep it when you rely on grid JavaScript features such as masonry, parallax or dividers.
 
 Additionally, Margin and Padding utilities no longer rely on `!important`. To support this, selector specificity was reduced in the Grid, Base and Form components. Direction-specific Margin utilities also take precedence over general ones. If your custom CSS or UIkit build relies on the previous specificity or override behavior, review those rules.
 
-The [Overflow Fade](utility.md#overflow-fade) utility no longer uses the `uk-overflow-fade` attribute. Use `.uk-overflow-fade-horizontal` or `.uk-overflow-fade-vertical` instead. The [Slider component](slider.md) no longer supports `.uk-slider-container-offset` or the `@slider-container-offset-*` Less variables. Use `.uk-overflow-fade-horizontal` on the slider container and wrap it in `.uk-overflow-fade-offset` instead.
+The [Overflow component](overflow.md) no longer uses the `uk-overflow-fade` attribute. Replace it with the `uk-overflow-drag` attribute and add the `.uk-overflow-fade-x` or `.uk-overflow-fade-y` class together with the `.uk-overflow-fade-animate` class. Also add the `.uk-min-width-max-content` class to the child element. If you use the `@overflow-fade-size` Less variable, replace it with the `--uk-overflow-fade-size` CSS variable.
+
+```html
+<div class="uk-overflow-fade-x uk-overflow-fade-animate" uk-overflow-drag>
+    <ul class="uk-subnav uk-min-width-max-content">…</ul>
+</div>
+```
+
+The [Slider component](slider.md) no longer supports `.uk-slider-container-offset` or the `@slider-container-offset-*` Less variables. Wrap the slider container in an element with the `.uk-overflow-offset-y` class instead.
 
 The [Accordion component](accordion.md) now uses a heading element containing an anchor for each accordion title. Update your markup by moving the `.uk-accordion-title` class from the anchor to the heading and keeping the accordion icon inside the anchor. Choose the heading level to fit your page structure. For example:
 

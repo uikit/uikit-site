@@ -94,16 +94,6 @@ The `.uk-slider-container` class is responsible for the clipping of the slider i
 </div>
 ```
 
-Since the slider effect needs a clipping container, box shadows of content items are also clipped. To prevent this and fade out the edges instead, add `.uk-overflow-fade-horizontal` to the slider container and wrap it in `.uk-overflow-fade-offset`. Add `.uk-overflow-fade-outside` to move the fades outside the content bounds.
-
-```html
-<div class="uk-overflow-fade-offset">
-    <div class="uk-slider-container uk-overflow-fade-horizontal uk-overflow-fade-outside">
-        <div class="uk-slider-items">…</div>
-    </div>
-</div>
-```
-
 ***
 
 ## Gap
@@ -701,15 +691,25 @@ Use the [Cover component](cover.md) so that images cover the whole item area and
 
 ***
 
-## Content
+## Content and clipping
 
-The slider is not restricted to images. Any content can be used like text, videos, images with text overlays or ken burns effect. Here is an example using the [Card component](card.md).
+The slider is not restricted to images. Any content can be used, like text, videos, images with text overlays or a Ken Burns effect. Since the slider container clips its content, shadows and other decorations that extend beyond its edges are cut off. To prevent this, use the offset and fade classes from the [Overflow fade component](overflow.md#fade).
+
+```html
+<div class="uk-overflow-offset-y">
+    <div class="uk-slider-container uk-overflow-fade-x uk-overflow-fade-outside">
+        <div class="uk-slider-items">…</div>
+    </div>
+</div>
+```
+
+Here is an example using the [Card component](card.md).
 
 ```example
 <div uk-slider>
     <div class="uk-position-relative uk-visible-toggle uk-light" tabindex="-1">
-        <div class="uk-overflow-fade-offset">
-            <div class="uk-slider-container uk-overflow-fade-horizontal">
+        <div class="uk-overflow-offset-y">
+            <div class="uk-slider-container uk-overflow-fade-x uk-overflow-fade-outside">
                 <div class="uk-slider-items uk-child-width-1-2@s uk-grid">
                     <div>
                         <div class="uk-card uk-card-default">
@@ -775,8 +775,6 @@ The slider is not restricted to images. Any content can be used like text, video
     <ul class="uk-slider-nav uk-dotnav uk-flex-center uk-margin"></ul>
 </div>
 ```
-
-**Note** Since the slider effect needs a clipping container, box shadows of content items are also clipped. Use `.uk-overflow-fade-horizontal` on the slider container and wrap it in `.uk-overflow-fade-offset` to prevent this. Alternatively, use the `uk-slider="center: true"` mode if your content items have a box shadow.
 
 ***
 
