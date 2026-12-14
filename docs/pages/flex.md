@@ -218,6 +218,39 @@ To determine how much space a flex item should take up, add one of the following
 
 ***
 
+## Expand height
+
+To make a nested element fill the remaining height of a container, add the `.uk-flex-expand-height-start` class to the container that provides the height and the `.uk-flex-expand-height-end` class to the nested element. The container and all elements between the container and the nested element become flex columns, so the nested element takes up the space left by its siblings. The nested element can be at any depth inside the container.
+
+| Class                          | Description                                                     |
+| ------------------------------ | --------------------------------------------------------------- |
+| `.uk-flex-expand-height-start` | Add this class to the container which provides the height.      |
+| `.uk-flex-expand-height-end`   | Add this class to the element which fills the remaining height. |
+
+```html
+<div class="uk-height-medium uk-flex-expand-height-start">
+    <div>…</div>
+    <div class="uk-flex-expand-height-end"></div>
+</div>
+```
+
+```example
+<div class="uk-height-medium uk-flex-expand-height-start">
+    <div class="uk-card uk-card-default uk-card-body">
+        <h3 class="uk-card-title">Headline</h3>
+        <div class="uk-flex-expand-height-end uk-overflow-auto">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+    </div>
+</div>
+```
+
+To add a scrollbar when the content of the nested element is higher than the remaining height, also add the `.uk-overflow-auto` class from the [Overflow component](overflow.md#fill-remaining-height).
+
+***
+
 ## Flex and grid
 
 The Flex component can be combined with a grid from the [Grid component](grid.md).
