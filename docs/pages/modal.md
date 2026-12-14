@@ -228,11 +228,15 @@ Using the [grid](grid.md) and [width](width.md) classes, you can create a nice, 
 
 ## Overflow
 
-By default, the page will scroll with the modal, if its content exceeds the window height. To apply a scrollbar inside the modal, add the `uk-overflow-auto` attribute from the [Overflow component](overflow.md#overflow-auto) to the modal body.
+By default, the page will scroll with the modal, if its content exceeds the window height. To apply a scrollbar inside the modal body instead, add the `.uk-flex-expand-height-start` and `.uk-max-height-1-1` classes to the modal dialog, and the `.uk-flex-expand-height-end` and `.uk-overflow-auto` classes to the modal body. This limits the dialog to the window height and lets the body fill the remaining space. Optionally, add a min-height class from the [Height component](height.md), for example `.uk-min-height-medium`, so the body keeps a usable height on small screens. Learn more in the [Overflow component](overflow.md#fill-remaining-height).
 
 ```html
 <div uk-modal>
-    <div class="uk-modal-dialog" uk-overflow-auto></div>
+    <div class="uk-modal-dialog uk-flex-expand-height-start uk-max-height-1-1">
+        <div class="uk-modal-header">…</div>
+        <div class="uk-modal-body uk-flex-expand-height-end uk-overflow-auto">…</div>
+        <div class="uk-modal-footer">…</div>
+    </div>
 </div>
 ```
 
@@ -240,7 +244,7 @@ By default, the page will scroll with the modal, if its content exceeds the wind
 <a class="uk-button uk-button-default" href="#modal-overflow" uk-toggle>Open</a>
 
 <div id="modal-overflow" uk-modal>
-    <div class="uk-modal-dialog">
+    <div class="uk-modal-dialog uk-flex-expand-height-start uk-max-height-1-1 uk-min-height-medium">
 
         <button class="uk-modal-close-default" type="button" uk-close></button>
 
@@ -248,7 +252,7 @@ By default, the page will scroll with the modal, if its content exceeds the wind
             <h2 class="uk-modal-title">Headline</h2>
         </div>
 
-        <div class="uk-modal-body" uk-overflow-auto>
+        <div class="uk-modal-body uk-flex-expand-height-end uk-overflow-auto">
 
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 

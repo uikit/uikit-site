@@ -20,6 +20,15 @@ The [Overflow component](overflow.md) no longer uses the `uk-overflow-fade` attr
 </div>
 ```
 
+The Overflow component also no longer supports the `uk-overflow-auto` attribute, including its `sel-container` and `sel-content` options. The `.uk-overflow-auto` class still works. To make an overflow container fill the remaining height of a parent container, add the `.uk-flex-expand-height-start` class to the parent and replace the attribute with the `.uk-flex-expand-height-end` and `.uk-overflow-auto` classes. Learn more in the [Flex component](flex.md#expand-height). For a scrollable modal body, also add the `.uk-max-height-1-1` class to the modal dialog. See the [Modal component](modal.md#overflow) for a full example.
+
+```html
+<div class="uk-modal-dialog uk-flex-expand-height-start uk-max-height-1-1">
+    <div class="uk-modal-header">…</div>
+    <div class="uk-modal-body uk-flex-expand-height-end uk-overflow-auto">…</div>
+</div>
+```
+
 The [Slider component](slider.md) no longer supports `.uk-slider-container-offset` or the `@slider-container-offset-*` Less variables. Wrap the slider container in an element with the `.uk-overflow-offset-y` class instead.
 
 The [Accordion component](accordion.md) now uses a heading element containing an anchor for each accordion title. Update your markup by moving the `.uk-accordion-title` class from the anchor to the heading and keeping the accordion icon inside the anchor. Choose the heading level to fit your page structure. For example:

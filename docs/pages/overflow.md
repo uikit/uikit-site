@@ -596,86 +596,33 @@ Add the `uk-overflow-drag` attribute to a scrolling container to scroll it by dr
 
 ***
 
-## Overflow Auto
+## Fill remaining height
 
-
-Add the `uk-overflow-auto` attribute to expand an element's height to make it fill the remaining height of a parent container. It provides a vertical scrollbar if its content is higher than the expanded height.
-
-```example
-<div class="uk-height-medium">
-    <div class="js-wrapper">
-
-        <p>Some content before the overflow auto container.</p>
-
-        <div uk-overflow-auto="selContainer: .uk-height-medium; selContent: .js-wrapper">
-            <div class="uk-grid uk-grid-small">
-                <div class="uk-width-1-2"><img src="images/light.jpg" width="1800" height="1200" alt=""></div>
-                <div class="uk-width-1-2"><img src="images/dark.jpg" width="1800" height="1200" alt=""></div>
-                <div class="uk-width-1-2"><img src="images/photo.jpg" width="1800" height="1200" alt=""></div>
-                <div class="uk-width-1-2"><img src="images/photo2.jpg" width="1800" height="1200" alt=""></div>
-            </div>
-        </div>
-
-        <p>Some content after the overflow auto container.</p>
-
-    </div>
-</div>
-```
-
-It's often used within the [Modal component](modal.md).
+To make an overflow container fill the remaining height of a parent container, combine the `.uk-overflow-auto` class with the expand height classes from the [Flex component](flex.md#expand-height). Add the `.uk-flex-expand-height-start` class to the element that provides the height and the `.uk-flex-expand-height-end` class to the overflow container. It provides a vertical scrollbar if its content is higher than the remaining height.
 
 ```html
-<div id="my-id" uk-modal>
-    <div class="uk-modal-dialog" uk-overflow-auto></div>
+<div class="uk-height-medium uk-flex-expand-height-start">
+    <div class="uk-flex-expand-height-end uk-overflow-auto">…</div>
 </div>
 ```
 
 ```example
-<a class="uk-button uk-button-default" href="#modal-overflow" uk-toggle>Open</a>
+<div class="uk-height-medium uk-flex-expand-height-start">
 
-<div id="modal-overflow" uk-modal>
-    <div class="uk-modal-dialog">
+    <p>Some content before the overflow container.</p>
 
-        <button class="uk-modal-close-default" type="button" uk-close></button>
-
-        <div class="uk-modal-header">
-            <h2 class="uk-modal-title">Headline</h2>
+    <div class="uk-flex-expand-height-end uk-overflow-auto">
+        <div class="uk-grid uk-grid-small">
+            <div class="uk-width-1-2"><img src="images/light.jpg" width="1800" height="1200" alt=""></div>
+            <div class="uk-width-1-2"><img src="images/dark.jpg" width="1800" height="1200" alt=""></div>
+            <div class="uk-width-1-2"><img src="images/photo.jpg" width="1800" height="1200" alt=""></div>
+            <div class="uk-width-1-2"><img src="images/photo2.jpg" width="1800" height="1200" alt=""></div>
         </div>
-
-        <div class="uk-modal-body" uk-overflow-auto>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-        </div>
-
-        <div class="uk-modal-footer uk-text-right">
-            <button class="uk-button uk-button-default uk-modal-close" type="button">Cancel</button>
-            <button class="uk-button uk-button-primary" type="button">Save</button>
-        </div>
-
     </div>
+
+    <p>Some content after the overflow container.</p>
+
 </div>
 ```
 
-You can change the target heights by adding the `selContainer` and `selContent` options to the attribute. [Learn more](javascript.md#component-configuration)
-
-| Option          | Value  | Default            | Description                                                                       |
-| --------------- | ------ | ------------------ | --------------------------------------------------------------------------------- |
-| `sel-container` | String | `.uk-modal`        | CSS selector for the container element which provides the height.                 |
-| `sel-content`   | String | `.uk-modal-dialog` | CSS selector for the element which wraps the inner content to provide its height. |
+This is often used within the [Modal component](modal.md#overflow).
