@@ -47,6 +47,8 @@ The [Height component](height.md#usage) renames its maximum height utility class
 | `.uk-height-max-medium` | `.uk-max-height-medium` |
 | `.uk-height-max-large`  | `.uk-max-height-large`  |
 
+The [Parallax component](parallax.md) and the parallax options of the [Grid component](grid.md#parallax) now use scroll-driven animations. Browsers without scroll timeline support show the content without the parallax effect.
+
 Finally, UIkit 3.26 removes the `Dimensions`, `empty()`, `fastdom`, `hasTouch`, `isVoidElement()`, `last()`, `MouseTracker`, `mute()`, `pause()`, `play()`, `positionAt()`, `ready()`, `sortBy()` and `toEventTargets()` JavaScript utilities. The `Transition` utility no longer triggers the `transitionend` and `transitioncanceled` events. If you use them in custom JavaScript, update your code to no longer rely on them.
 
 ***
