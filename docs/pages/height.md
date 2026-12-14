@@ -10,12 +10,14 @@ UIkit's Height component offers three options to set heights: using simple fixed
 
 UIkit provides a number of useful classes to alter an element's height.
 
-| Class                                             | Description                                                                                  |
-| ------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `.uk-height-1-1`                                  | This class applies a height of 100%. This only works if the parent element has a set height. |
-| `.uk-height-small `<br> `.uk-max-height-small `   | These classes apply a height or max-height of _150px_.                                       |
-| `.uk-height-medium `<br> `.uk-max-height-medium ` | These classes apply a height or max-height of _300px_.                                       |
-| `.uk-height-large `<br> `.uk-max-height-large `   | These classes apply a height or max-height of _450px_.                                       |
+| Class                                                                         | Description                                                                                          |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `.uk-height-1-1`                                                              | This class applies a height of 100%. This only works if the parent element has a set height.         |
+| `.uk-height-small`<br> `.uk-min-height-small`<br> `.uk-max-height-small`      | These classes apply a height, min-height or max-height of _150px_.                                   |
+| `.uk-height-medium`<br> `.uk-min-height-medium`<br> `.uk-max-height-medium`   | These classes apply a height, min-height or max-height of _300px_.                                   |
+| `.uk-height-large`<br> `.uk-min-height-large`<br> `.uk-max-height-large`      | These classes apply a height, min-height or max-height of _450px_.                                   |
+| `.uk-min-height-0`                                                            | This class removes the min-height, e.g. to allow flex items to shrink below their content height.    |
+| `.uk-max-height-1-1`                                                          | This class applies a max-height of 100%. This only works if the parent element has a set height.     |
 
 ```html
 <div class="uk-height-small"></div>
