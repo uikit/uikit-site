@@ -118,7 +118,7 @@ By default, flex-based navigation like a [Subnav](subnav.md) or [Tab](tab.md) wr
 </div>
 ```
 
-If a navigation applies a style to the list itself, like the bottom border of the [Tab component](tab.md), add the `.uk-min-width-max-content` class from the [Width component](width.md) to the list. The list then grows to the full width of its items instead of ending at the edge of the container, so the border extends across all items.
+If a navigation applies a style to the list itself, like the bottom border of the [Tab component](tab.md), add the `.uk-min-width-max-content` class from the [Width component](width.md#intrinsic-width) to the list. The list then grows to the full width of its items instead of ending at the edge of the container, so the border extends across all items.
 
 ```html
 <div class="uk-overflow-fade-x">

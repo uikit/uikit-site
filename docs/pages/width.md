@@ -191,6 +191,25 @@ In addition to the calculated width classes, you can also add one of the followi
 
 ***
 
+## Intrinsic width
+
+To size an element based on its content, add one of the following classes. The min-width classes prevent an element from becoming narrower than its content, for example to let a navigation inside an [Overflow container](overflow.md) grow to the full width of its items.
+
+| Class                       | Description                                                                         |
+| --------------------------- | ----------------------------------------------------------------------------------- |
+| `.uk-width-fit-content`     | The width fits the content, but doesn't exceed the available space.                 |
+| `.uk-width-max-content`     | The width is the content's preferred width, even if it exceeds the available space. |
+| `.uk-width-min-content`     | The width is the content's smallest possible width, e.g. its longest word.          |
+| `.uk-min-width-fit-content` | Applies `fit-content` as min-width.                                                 |
+| `.uk-min-width-max-content` | Applies `max-content` as min-width.                                                 |
+| `.uk-min-width-min-content` | Applies `min-content` as min-width.                                                 |
+
+```html
+<ul class="uk-subnav uk-min-width-max-content">…</ul>
+```
+
+***
+
 ## Mixing widths
 
 You can also combine `.uk-child-width-*` classes with `.uk-width-*` classes for individual items. That way it is possible, for example, to create a grid with one item that has a specific width and all other items expanding to fill the remaining space.
