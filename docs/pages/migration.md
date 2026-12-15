@@ -31,7 +31,7 @@ The Overflow component also no longer supports the `uk-overflow-auto` attribute,
 
 The [Slider component](slider.md) no longer supports `.uk-slider-container-offset` or the `@slider-container-offset-*` Less variables. Wrap the slider container in an element with the `.uk-overflow-offset-y` class instead.
 
-The [Accordion component](accordion.md) now uses a heading element containing an anchor for each accordion title. Update your markup by moving the `.uk-accordion-title` class from the anchor to the heading and keeping the accordion icon inside the anchor. Choose the heading level to fit your page structure. For example:
+The [Accordion component](accordion.md) now uses a heading element containing an anchor for each accordion title. Update your markup by moving the `.uk-accordion-title` class from the anchor to the heading and keeping the accordion icon inside the anchor. Choose the heading level to fit your page structure. Clicks on the heading outside the anchor no longer toggle the item. For example:
 
 ```html
 <h3 class="uk-accordion-title">
@@ -49,7 +49,7 @@ The [Height component](height.md#usage) renames its maximum height utility class
 
 The [Parallax component](parallax.md) and the parallax options of the [Grid component](grid.md#parallax) now use scroll-driven animations. Browsers without scroll timeline support show the content without the parallax effect.
 
-Finally, UIkit 3.26 removes the `Dimensions`, `empty()`, `fastdom`, `hasTouch`, `isVoidElement()`, `last()`, `MouseTracker`, `mute()`, `pause()`, `play()`, `positionAt()`, `ready()`, `sortBy()` and `toEventTargets()` JavaScript utilities. The `Transition` utility no longer triggers the `transitionend` and `transitioncanceled` events. If you use them in custom JavaScript, update your code to no longer rely on them.
+Finally, UIkit 3.26 removes the `Dimensions`, `empty()`, `fastdom`, `hasTouch`, `isVoidElement()`, `last()`, `MouseTracker`, `mute()`, `pause()`, `play()`, `positionAt()`, `ready()`, `sortBy()` and `toEventTargets()` JavaScript utilities. Use `coverDimensions()` instead of `Dimensions.cover()`. The `Transition` utility no longer triggers the `transitionend` and `transitioncanceled` events. If you use them in custom JavaScript, update your code to no longer rely on them.
 
 ***
 

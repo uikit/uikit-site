@@ -482,7 +482,7 @@ Set the `--uk-overflow-fade-size-outside` CSS variable to customize how far the 
 
 ## Drag
 
-Add the `uk-overflow-drag` attribute to a scrolling container to scroll it by dragging with a mouse.
+Add the `uk-overflow-drag` attribute to a scrolling container to scroll it by dragging with a mouse. It drags along every axis the container can scroll: horizontally, vertically or both.
 
 ```html
 <div class="uk-overflow-fade-x" uk-overflow-drag>…</div>
