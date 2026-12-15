@@ -160,7 +160,7 @@ There are two classes to center elements outside on the left and right of the pa
 
 ## Small modifier
 
-To apply a small margin to positioned elements, add the `.uk-position-small` class. Margin classes from the [Margin component](margin.md) override the margin of the `.uk-position-small`, `.uk-position-medium` and `.uk-position-large` modifiers.
+To apply a small margin to positioned elements, add the `.uk-position-small` class.
 
 ```html
 <div class="uk-position-small uk-position-center"></div>

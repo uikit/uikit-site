@@ -11,7 +11,7 @@ The Accordion component consists of a parent container with the `uk-accordion` a
 | `.uk-accordion-title`   | Defines and styles the title for each accordion item.                      |
 | `.uk-accordion-content` | Defines the content part for each accordion item.                          |
 
-Use a heading element containing an `<a>` element for each title. Choose the heading level to fit your page structure. Only the `<a>`, `<button>` or `<summary>` element inside the title toggles the item. Clicks elsewhere in the heading don't.
+Use a heading element containing an `<a>` element for each title. Choose the heading level to fit your page structure. Only the `<a>`, `<button>` or `<summary>` element inside the title toggles the item.
 
 To apply a style to the accordion add the `.uk-accordion-default` modifier.
 

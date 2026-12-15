@@ -141,8 +141,6 @@ You can apply different size modifiers to cards that will decrease or increase t
 | `.uk-card-small` | Add this class to apply a smaller padding. |
 | `.uk-card-large` | Add this class to apply a larger padding.  |
 
-**Note** Padding classes from the [Padding component](padding.md), for example `.uk-padding-remove`, override the padding of the size modifiers.
-
 ```html
 <div class="uk-card uk-card-small uk-card-default"></div>
 
