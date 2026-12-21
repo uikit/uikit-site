@@ -233,8 +233,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       uikit:
-        specifier: 3.25.33
-        version: 3.25.33
+        specifier: 3.25.34
+        version: 3.25.34
       vite:
         specifier: ^8.4.2
         version: 8.4.2(less@4.9.1)
@@ -1417,8 +1417,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  uikit@3.25.33:
-    resolution: {integrity: sha512-bzUMUGJMYB/9wnfK6BRHtP1TVJO5aalX63RiR6tUjHYtFwJK+2idEymAbj3YyTAS1dMHtBsf+aP15DyJOFw6Gg==}
+  uikit@3.25.34:
+    resolution: {integrity: sha512-cn23a6avyJ31lOYkx+QrzE4WfnOkvfUr68bGRjGE1+kmTDExtuWqQHI2lMsxn1FkQXJRkrLeM9d1NpzfY1ViPQ==}
 
   unicorn-magic@0.3.0:
     resolution: {integrity: sha512-+QBBXBCvifc56fsbuxZQ6Sic3wqqc3WWaqxs58gvJrcOuN83HGTCwz3oS5phzU9LthRNE9VrJCFCLUgHeeFnfA==}
@@ -2582,7 +2582,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  uikit@3.25.33: {}
+  uikit@3.25.34: {}
 
   unicorn-magic@0.3.0: {}
 
