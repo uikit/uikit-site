@@ -41,4 +41,4 @@ jobs:
             [uikit]
             91.98.38.146
 
-          key: ${{ secrets.ACTIONS_SSH_PRIVATE_KEY }}
+          key: ${{ secrets.UIKIT_SSH_PRIVATE_KEY }}
