@@ -12,10 +12,6 @@ on:
           - docker-hub
           - ecr-public
 
-env:
-  ANSIBLE_REMOTE_USER: root
-  ANSIBLE_PYTHON_INTERPRETER: auto_silent
-
 jobs:
   build:
     uses: ./.github/workflows/build.yml
@@ -28,17 +24,28 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+      id-token: write # Tailscale workload identity
+
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Connect to Tailscale
+        uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          audience: ${{ secrets.TS_AUDIENCE }}
+          tags: tag:ci
 
       - name: Run playbook
-        uses: dawidd6/action-ansible-playbook@v9
+        uses: dawidd6/action-ansible-playbook@126642a1c6ce512da255ef2b41e8ee90f0077474 # v9
         with:
           playbook: ./.github/playbooks/setup.yml
-          options: -e "uikit_domain='getuikit.com, www.getuikit.com'"
           inventory: |
             [uikit]
-            91.98.38.146
+            uikit-site.taila1ab6d.ts.net ansible_user=root
 
           key: ${{ secrets.UIKIT_SSH_PRIVATE_KEY }}
+          options: -e "uikit_domain='getuikit.com, www.getuikit.com'"
